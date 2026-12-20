@@ -1,0 +1,48 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bytemuck = "1.25.2"
+egui = "0.38.0"
+egui-wgpu = "0.38.0"
+egui-winit = "0.38.0"
+fixed = "1.31.0"
+image = "0.25.10"
+kira = "0.12.6"
+libloading = "0.9.1"
+mlua = { version = "0.12.3", features = ["lua54", "vendored"] }
+noise = "0.9.0"
+pollster = "1.0.3"
+rand = "0.10.4"
+rand_chacha = "0.10.0"
+rand_pcg = "0.10.3"
+renet = "2.0.1"
+ron = "0.12.3"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.3"
+tracy-client = { version = "0.19.1", optional = true }
+wasmtime = "49.0.7"
+wgpu = "30.0.2"
+winit = "0.30.13"
+# Engine libraries
+assets = { path = "../engine/assets" }
+audio = { path = "../engine/audio" }
+data = { path = "../engine/data" }
+input = { path = "../engine/input" }
+physics = { path = "../engine/physics" }
+random = { path = "../engine/random" }
+rendering = { path = "../engine/rendering" }
+window = { path = "../engine/window" }
+# Gameplay
+gameplay = { path = "../gameplay" }
+
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[features]
+tracy-client = ["dep:tracy-client"]
+# [dependencies]
+# serde = { workspace = true }
